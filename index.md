@@ -1,11 +1,11 @@
 ---
-title: Datenschutzerklärung / Privacy Policy – Fahrtenbuch
+title: Datenschutzerklärung / Privacy Policy – Driverjournal
 ---
 
 # Datenschutzerklärung
 
 > **Hinweis:** Dies ist eine Vorlage, die auf der tatsächlichen technischen
-> Funktionsweise der App „Fahrtenbuch“ basiert (siehe Quellcode). Sie ersetzt
+> Funktionsweise der App „Driverjournal“ basiert (siehe Quellcode). Sie ersetzt
 > keine Rechtsberatung. Bitte vor Veröffentlichung im App Store durch eine
 > auf IT-/Datenschutzrecht spezialisierte Person prüfen lassen – insbesondere
 > im Hinblick auf ein ggf. erforderliches Impressum (§ 5 DDG) und die
@@ -28,8 +28,8 @@ E-Mail: stefan.deuringer@web.de
 
 ## 2. Grundsätzliches
 
-„Fahrtenbuch“ ist eine App zur automatischen und manuellen Erfassung von
-Autofahrten (digitales Fahrtenbuch). Alle in der App erfassten Daten –
+„Driverjournal“ ist eine App zur automatischen und manuellen Erfassung von
+Autofahrten (digitales Driverjournal). Alle in der App erfassten Daten –
 Fahrten, Kilometerstände, Adressen, Fahrzeuge – werden **ausschließlich
 lokal auf deinem iPhone** gespeichert (mittels Apple SwiftData). Es gibt
 keinen eigenen Server des Anbieters, kein Nutzerkonto, keine Registrierung
@@ -82,7 +82,7 @@ keine Daten.
 
 ### 3.4 Manuell eingegebene Daten
 
-Fahrtenbuch-Einträge (Datum, Uhrzeit, Kilometerstände, Start-/Zieladresse,
+Driverjournal-Einträge (Datum, Uhrzeit, Kilometerstände, Start-/Zieladresse,
 Kategorie „privat“/„beruflich“) sowie Fahrzeugbezeichnungen, die du manuell
 einträgst oder änderst, werden ausschließlich lokal auf deinem Gerät
 gespeichert.
@@ -158,7 +158,7 @@ zum Zeitpunkt deines Besuchs abrufbare Fassung.
 # Privacy Policy (English)
 
 > **Note:** This is a template based on the actual technical functionality
-> of the "Fahrtenbuch" app (see source code). It does not constitute legal
+> of the "Driverjournal" app (see source code). It does not constitute legal
 > advice. Please have it reviewed by a qualified lawyer before publishing to
 > the App Store, and make sure it matches what you declare in App Store
 > Connect's "App Privacy" (Nutrition Label) section. Replace all
@@ -176,7 +176,7 @@ E-Mail: stefan.deuringer@web.de
 
 ## 2. Overview
 
-"Fahrtenbuch" is an app for automatically and manually logging car trips
+"Driverjournal" is an app for automatically and manually logging car trips
 (a digital driving logbook). All data recorded in the app — trips, odometer
 readings, addresses, vehicles — is stored **exclusively locally on your
 iPhone** (using Apple SwiftData). There is no server operated by the
